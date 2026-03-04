@@ -1,0 +1,42 @@
+{
+  "name": "ai-language-pro",
+  "version": "1.0.0",
+  "description": "Professional pronunciation assessment platform with AI-powered feedback",
+  "main": "index.js",
+  "scripts": {
+    "setup": "python setup.py",
+    "start": "start.bat",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && python app.py",
+    "dev:frontend": "cd frontend/ailanguagepro && npm start",
+    "build": "cd frontend/ailanguagepro && npm run build",
+    "test": "cd frontend/ailanguagepro && npm test",
+    "install:all": "cd backend && pip install -r requirements.txt && cd ../frontend/ailanguagepro && npm install"
+  },
+  "keywords": [
+    "pronunciation",
+    "ai",
+    "language-learning",
+    "speech-recognition",
+    "flask",
+    "react",
+    "mongodb"
+  ],
+  "author": "AI Language Pro Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/ai-language-pro.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/ai-language-pro/issues"
+  },
+  "homepage": "https://github.com/your-username/ai-language-pro#readme",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "python": ">=3.8.0"
+  }
+}
